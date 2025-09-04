@@ -1,0 +1,6 @@
+1.ambil api key dari groq.com
+2.tempel di 
+export GROQ_API_KEY="API_KEY_MU"
+
+3.contoh
+export GROQ_API_KEY="gsk_xxxx"
